@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meghna River Launch Captain — F&amp;F Games</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #041524;
+      color: #f8fafc;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2.5rem 1.25rem;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.28), transparent 45%),
+        radial-gradient(circle at 80% 30%, rgba(20, 184, 166, 0.22), transparent 45%),
+        linear-gradient(180deg, #041524 0%, #0a2942 100%);
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: rgba(14, 116, 144, 0.3);
+      color: #7dd3fc;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      margin: 0 0 0.7rem;
+      font-size: clamp(2.1rem, 6vw, 4rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #ffffff, #7dd3fc, #facc15);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .credit {
+      display: inline-block;
+      margin: 0 auto 1.15rem;
+      padding: 0.32rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(250, 204, 21, 0.5);
+      color: #facc15;
+      font-size: 0.84rem;
+      font-weight: 800;
+    }
+    .sub {
+      margin: 0 auto 2rem;
+      max-width: 580px;
+      color: #e0f2fe;
+      font-size: 1.05rem;
+    }
+    .scroll-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.8rem 1.5rem;
+      border-radius: 999px;
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      background: rgba(255, 255, 255, 0.08);
+      color: #e0f2fe;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .scroll-hint:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+    .info-band {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 4rem 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+    .card {
+      background: rgba(10, 38, 62, 0.88);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-top: 3px solid #38bdf8;
+      border-radius: 16px;
+      padding: 1.35rem 1.2rem;
+    }
+    .card h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1.1rem;
+      color: #ffffff;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #bae6fd;
+    }
+    .play-section {
+      min-height: 60vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4.5rem 1.25rem;
+      background: linear-gradient(180deg, #0a2942 0%, #030e18 100%);
+      border-top: 2px solid rgba(56, 189, 248, 0.3);
+    }
+    .play-section h2 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.7rem, 4.5vw, 2.5rem);
+      color: #ffffff;
+    }
+    .play-section p {
+      margin: 0 0 1.75rem;
+      color: #bae6fd;
+      font-size: 1rem;
+    }
+    .play-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.15rem 3.2rem;
+      border-radius: 16px;
+      background: #facc15;
+      color: #1c1917;
+      text-decoration: none;
+      font-size: 1.45rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 0 14px 36px rgba(250, 204, 21, 0.4);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .play-btn:hover {
+      background: #fde047;
+      transform: translateY(-3px) scale(1.03);
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem 1.25rem 2.25rem;
+      background: #030e18;
+      color: #7dd3fc;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    @media (max-width: 720px) {
+      .info-band {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <span class="badge">F&amp;F Games</span>
+    <h1>Welcome to Meghna River Launch Captain</h1>
+    <div><span class="credit">made by Farshid,F&amp;F</span></div>
+    <p class="sub">
+      Take the helm of a 3D Bangladeshi river launch, deliver passengers across the Meghna toward Bhola, and upgrade your fleet.
+    </p>
+    <a class="scroll-hint" href="#play-zone">Scroll Down to Play &darr;</a>
+  </section>
+
+  <section class="info-band" aria-label="Game Highlights">
+    <article class="card">
+      <h2>3D Meghna Waves</h2>
+      <p>Sail across open river waters with live radar, speed controls, and changing river weather.</p>
+    </article>
+    <article class="card">
+      <h2>Horn &amp; Shield</h2>
+      <p>Blast your deep river launch horn and activate your bow shield to clear hazards safely.</p>
+    </article>
+    <article class="card">
+      <h2>Shipyard &amp; Taka (&#2547;)</h2>
+      <p>Earn Taka (&#2547;) on every voyage and unlock bigger launches and upgrades saved in your browser.</p>
+    </article>
+  </section>
+
+  <section id="play-zone" class="play-section">
+    <h2>Ready to Set Sail, Captain?</h2>
+    <p>Click the button below to launch the 3D game.</p>
+    <a class="play-btn" href="game.html">PLAY</a>
+  </section>
+
+  <footer>
+    Meghna River Launch Captain &bull; made by Farshid,F&amp;F
+  </footer>
+</body>
+</html>
